@@ -24,7 +24,7 @@
     },
     "devDependencies": {
         "@babel/core": "8.1.4",
-        "@babel/eslint-parser": "8.1.2",
+        "@babel/eslint-parser": "8.1.5",
         "@types/dockerode": "4.0.1",
         "@types/node": "26.6.11"
     }
